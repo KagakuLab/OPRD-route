@@ -12,7 +12,7 @@ It starts with process chemistry papers from *Organic Process Research & Develop
 
 Routes developed for manufacturing hold information that reaction-level databases lose: the order of steps, the overall strategy and the choices that make a route practical at scale. Structured route data is needed to train and evaluate synthesis planning tools at the route level, and to compare the routes chemists design with the ones algorithms propose.
 
-Candidate papers
+1. Candidate papers
 ---------------------
 
 **A. Gold** (``papers/gold.csv``, 293 papers)
@@ -33,7 +33,7 @@ selected papers that report a multi-step route and then kept those classified as
 Bronze has not been checked by hand and is dynamic: it will change as the NLP model is retrained and new
 journals are added.
 
-Digitalized routes
+2. Digitalized routes
 ---------------------
 
 Digitalized routes will be stored in ``routes/``, one JSON file per route, following the format of
