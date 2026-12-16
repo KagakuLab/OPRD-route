@@ -1,0 +1,33 @@
+{
+  "background": {
+    "name": "",
+    "author": "",
+    "year": null,
+    "drug_name": "",
+    "manufacturer": "",
+    "citation": "",
+    "doi": ""
+  },
+  "synthesis": [
+    {
+      "reaction_id": "",
+      "reaction_smiles": "",
+      "reaction_smiles_mapped": "",
+      "mapping_confidence": null,
+      "conditions": {
+        "raw_description": "",
+        "GENERAL_REAGENTS": [],
+        "GENERAL_REAGENTS_SMILES": [],
+        "CATALYSTS": [],
+        "CATALYSTS_SMILES": [],
+        "LIGANDS": [],
+        "LIGANDS_SMILES": [],
+        "SOLVENTS": [],
+        "SOLVENTS_SMILES": [],
+        "MODIFIERS": [],
+        "TEMPERATURE": [],
+        "YIELD": []
+      }
+    }
+  ]
+}
