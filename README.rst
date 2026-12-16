@@ -6,20 +6,20 @@ It starts with process chemistry papers from *Organic Process Research & Develop
 
 Routes developed for manufacturing hold information that reaction-level databases lose: the order of steps, the overall strategy and the choices that make a route practical at scale. Structured route data is needed to train and evaluate synthesis planning tools at the route level, and to compare the routes chemists design with the ones algorithms propose.
 
-Corpora
+Candidate papers
 ---------------------
 
-**A. Gold** (``corpora/gold.csv``, 293 papers)
+**A. Gold** (``papers/gold.csv``, 293 papers)
 
 OPRD papers set aside by hand while collecting targets for OPRD-target, because their routes are high quality,
 detailed and informative. Gold is the first priority for digitalization.
 
-**B. Silver** (``corpora/silver.csv``, 1635 papers)
+**B. Silver** (``papers/silver.csv``, 1635 papers)
 
 All other OPRD papers (1997–2022) that report a multi-step route. They were screened by hand during target collection
 but not selected for Gold.
 
-**C. Bronze** (``corpora/bronze.csv``, 1284 papers)
+**C. Bronze** (``papers/bronze.csv``, 1284 papers)
 
 Papers from five synthetic chemistry journals (1997–2022): *The Journal of Organic Chemistry*, *Synthesis*, *Organic Letters*,
 *Synthetic Communications* and the *Journal of the American Chemical Society*. An NLP model applied to titles and abstracts
@@ -27,7 +27,7 @@ selected papers that report a multi-step route and then kept those classified as
 Bronze has not been checked by hand and is dynamic: it will change as the NLP model is retrained and new
 journals are added.
 
-Routes
+Digitalized routes
 ---------------------
 
 Digitalized routes will be stored in ``routes/``, one JSON file per route, following the format of
