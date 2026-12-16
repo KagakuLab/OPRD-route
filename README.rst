@@ -9,17 +9,17 @@ Routes developed for manufacturing hold information that reaction-level database
 1. Candidate papers
 ---------------------
 
-**A. Gold** (``papers/gold.csv``, 293 papers)
+**A. Gold** (``papers/gold_293.csv``, 293 papers)
 
 OPRD papers set aside by hand while collecting targets for OPRD-target, because their routes are high quality,
 detailed and informative. Gold is the first priority for digitalization.
 
-**B. Silver** (``papers/silver.csv``, 1635 papers)
+**B. Silver** (``papers/silver_1635.csv``, 1635 papers)
 
 All other OPRD papers (1997–2022) that report a multi-step route. They were screened by hand during target collection
 but not selected for Gold.
 
-**C. Bronze** (``papers/bronze.csv``, 1284 papers)
+**C. Bronze** (``papers/bronze_1284.csv``, 1284 papers)
 
 Papers from five synthetic chemistry journals (1997–2022): *The Journal of Organic Chemistry*, *Synthesis*, *Organic Letters*,
 *Synthetic Communications* and the *Journal of the American Chemical Society*. An NLP model applied to titles and abstracts
