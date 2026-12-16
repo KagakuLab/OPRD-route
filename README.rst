@@ -1,9 +1,11 @@
 OPRD-route
 ==========
 
-.. image:: https://img.shields.io/badge/Gold-0%2F293%20routes-lightgrey
-.. image:: https://img.shields.io/badge/Silver-0%2F1635%20routes-lightgrey
-.. image:: https://img.shields.io/badge/Bronze-0%2F1284%20routes-lightgrey
+|gold| |silver| |bronze|
+
+.. |gold| image:: https://img.shields.io/badge/Gold-0%2F293%20routes-lightgrey
+.. |silver| image:: https://img.shields.io/badge/Silver-0%2F1635%20routes-lightgrey
+.. |bronze| image:: https://img.shields.io/badge/Bronze-0%2F1284%20routes-lightgrey
 
 OPRD-route turns multi-step synthesis routes reported in the literature into structured, machine-readable data.
 It starts with process chemistry papers from *Organic Process Research & Development* (OPRD) and then extends to the wider synthetic chemistry literature.
