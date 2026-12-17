@@ -12,7 +12,7 @@ It starts with process chemistry papers from *Organic Process Research & Develop
 
 Routes developed for manufacturing hold information that reaction-level databases lose: the order of steps, the overall strategy and the choices that make a route practical at scale. Structured route data is needed to train and evaluate synthesis planning tools at the route level, and to compare the routes chemists design with the ones algorithms propose.
 
-1. Candidate papers
+Candidate papers
 ---------------------
 
 **A. Gold** (``papers/gold.csv``, 293 papers)
@@ -35,7 +35,7 @@ sorts the route papers into manufacturing-like, total synthesis-like or uncertai
 manufacturing-like. It has not been checked by hand and is dynamic: it will change as the models are retrained and new
 journals are added.
 
-2. Digitalized routes
+Digitalized routes
 ---------------------
 
 Digitalized routes will be stored in ``routes/``, one JSON file per route, following the format of
@@ -44,7 +44,7 @@ the `Chemistry by Design dataset <https://github.com/chemistry-by-design/cbyd>`_
 Digitalization has not started yet. Gold routes will be added first.
 
 
-3. Possible usage
+Possible usage
 ---------------------
 
 The collection of papers can be used:
