@@ -7,10 +7,11 @@ OPRD-route
 .. |silver| image:: https://img.shields.io/badge/Silver-0%2F1635%20routes-lightgrey
 .. |bronze| image:: https://img.shields.io/badge/Bronze-0%2F1284%20routes-lightgrey
 
-OPRD-route turns multi-step synthesis routes reported in the literature into structured, machine-readable data.
-It starts with process chemistry papers from *Organic Process Research & Development* (OPRD) and then extends to the wider synthetic chemistry literature.
+Molecules and reactions are well covered by mature datasets and databases. Multi-step synthesis routes are harder to capture,
+and the few route datasets that exist mostly cover total synthesis. Routes developed for manufacturing remain largely undigitized.
 
-Routes developed for manufacturing hold information that reaction-level databases lose: the order of steps, the overall strategy and the choices that make a route practical at scale. Structured route data is needed to train and evaluate synthesis planning tools at the route level, and to compare the routes chemists design with the ones algorithms propose.
+The first step in extracting routes is knowing where to find them. So we are starting there: we publish three collections
+of papers that report manufacturing synthesis routes.
 
 Candidate papers
 ---------------------
