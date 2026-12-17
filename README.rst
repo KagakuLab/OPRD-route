@@ -28,9 +28,11 @@ but not selected for Gold.
 **C. Bronze** (``papers/bronze.csv``, 1284 papers)
 
 Papers from five synthetic chemistry journals (1997–2022): *The Journal of Organic Chemistry*, *Synthesis*, *Organic Letters*,
-*Synthetic Communications* and the *Journal of the American Chemical Society*. An NLP model was applied to titles and abstracts
-selected papers that report a multi-step route and then kept those classified as manufacturing-like rather than total synthesis-like.
-Bronze has not been checked by hand and is dynamic: it will change as the NLP model is retrained and new
+*Synthetic Communications* and the *Journal of the American Chemical Society*. They were selected by two NLP models applied
+to titles and abstracts. The first model, trained on OPRD papers with and without routes, predicts whether a paper reports
+a multi-step synthesis route. The second model, trained on OPRD route papers and total synthesis papers from Chemistry by Design dataset,
+sorts the route papers into manufacturing-like, total synthesis-like or uncertain. Bronze lists the papers classified as
+manufacturing-like. It has not been checked by hand and is dynamic: it will change as the models are retrained and new
 journals are added.
 
 2. Digitalized routes
@@ -40,4 +42,14 @@ Digitalized routes will be stored in ``routes/``, one JSON file per route, follo
 the `Chemistry by Design dataset <https://github.com/chemistry-by-design/cbyd>`_.
 
 Digitalization has not started yet. Gold routes will be added first.
+
+
+3. Possible usage
+---------------------
+
+The collection of papers can be used:
+
+1. By chemists, as a reading list for reviewing manufacturing synthesis routes.
+2. As a list of candidate papers for extracting and digitalizing manufacturing synthesis routes.
+3. As a curated paper collection for training or fine-tuning language models on manufacturing synthesis.
 
